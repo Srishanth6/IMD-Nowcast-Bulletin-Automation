@@ -131,12 +131,11 @@ All tests run offline using mocked IMD responses.
 
 ## Team
 
-This project was built jointly by a three-member team, and all three members contributed **equally**.
+This project was built by a two-member team.
 
 | Name | Role | GitHub |
 |---|---|---|
 | B. Srishanth Reddy | Team Lead | [@Srishanth6](https://github.com/Srishanth6) |
-| Ashmitha | Team Member | [@ashmitha-2366](https://github.com/ashmitha-2366) |
 | K. Vedanidhi | Team Member | [@Kvedanidhi](https://github.com/Kvedanidhi) |
 
 ## Acknowledgements
